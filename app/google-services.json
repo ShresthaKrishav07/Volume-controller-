@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "913933829696",
+    "firebase_url": "https://volumecontrol-8f597-default-rtdb.firebaseio.com",
+    "project_id": "volumecontrol-8f597",
+    "storage_bucket": "volumecontrol-8f597.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913933829696:android:1250f5e57b45c484a641a5",
+        "android_client_info": {
+          "package_name": "com.example.volumecontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaPH2wkT_iI7dimbQcq-BqeXH0i78YU6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
